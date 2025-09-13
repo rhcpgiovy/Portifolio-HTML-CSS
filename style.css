@@ -1,0 +1,134 @@
+/* ESTILO GERAL */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Michroma", sans-serif;
+}
+
+body{
+    background-color:#e6e6e6;
+    height: 100px;
+
+}
+
+.interface{
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+
+/* ESTILO CABEÇALHO */
+header{
+    padding: 40px 4%;
+}
+
+header >.interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+header a{
+    color: #535353;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+
+header a:hover{
+    color: #000000;
+    transform: scale(1.05);
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav li {
+    display: inline-block;
+    padding: 0 40px;
+
+}
+
+.btn-contato button{
+    padding: 10px 30px;
+    font-weight: 700;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: #AA5EE8;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+
+header .btn-contato button:hover{
+    box-shadow: 0px 0px 8px #7310c4;
+}
+/* GPT **/
+.logo {
+    /* Mantém a logo no canto esquerdo */
+    display: flex;
+    align-items: center; /* centraliza verticalmente se o header for alto */
+    justify-content: flex-start; /* garante que fique à esquerda */
+    width: 150px;  /* largura da div */
+    height: 80px;  /* altura da div */
+}
+
+.logo img {
+    width: 100%;  /* a imagem ocupa toda a largura da div */
+    height: auto; /* mantém a proporção da imagem */
+    object-fit: contain; /* garante que a imagem não deforme */
+}
+
+/* ESTILO DO TOPO */
+
+section.topo-do-site{
+    padding: 40px 4%
+}
+
+section.topo-do-site.flex{
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.topo-do-site h1{
+    font-size: 35px;
+    line-height: 40px;
+
+}
+.topo-do-site .txt-topo-site h1 span{ 
+    color: #7310c4;
+    font-size: 80px;
+}
+
+.topo-do-site .txt-topo-site p{
+    margin: 40px 0px;
+}
+
+.btn-contato button:hover{
+    box-shadow: 0px 0px 8px #7310c4;
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+.topo-do-site .img-topo-site img{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+
+}
+
+@keyframes flutuar {
+    0% {
+        top: 0;
+    }
+    100%{
+        top: 30px
+    }
+}
